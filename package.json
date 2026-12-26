@@ -4,7 +4,8 @@
     "dev": "saber",
     "build": "saber build",
     "prebuild": "node prepare-saber.cjs",
-    "predev": "node prepare-saber.cjs"
+    "predev": "node prepare-saber.cjs",
+    "start": "serve public --no-port-switching -l tcp://0.0.0.0:${PORT:-3000}"
   },
   "devDependencies": {
     "saber": "0.10.4",
@@ -17,5 +18,8 @@
   },
   "overrides": {
     "vue-loader": "15.9.8"
+  },
+  "dependencies": {
+    "serve": "^14.2.8"
   }
 }
